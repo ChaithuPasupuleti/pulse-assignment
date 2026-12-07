@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Database (created on first run)
+*.db
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Old submission files
+Pulse-Submission/
+Pulse-Submission.zip
+
+# OS / editor
+.DS_Store
+*.log
